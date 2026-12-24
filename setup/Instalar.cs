@@ -27,7 +27,26 @@ public static class Package
     }
     private static readonly Client[] Clients={
         new Client("node.exe","ChatGPT · Node.js","https://nodejs.org/dist/v26.13.1/win-x64/node.exe",
-            "f5109dc868ec38703ad8f305e0aceece717cb60d4889873f434017af4e96cccb","OpenJS Foundation",100089160)
+            "f5109dc868ec38703ad8f305e0aceece717cb60d4889873f434017af4e96cccb","OpenJS Foundation",100089160),
+        new Client("piper.whl","Piper 1.9.2","https://files.pythonhosted.org/packages/2e/22/61932d4cc8cd39fe970a7ede457e32babee43bbc2b0ace51e235456ddb57/piper_tts-1.9.2-cp39-abi3-win_amd64.whl","0c89e953a9a8dd43fbac1137774607a6d8dc41364575c8ac743e17f5b1ff526c",null,34802488),
+        new Client("es_AR-daniela-high.onnx","daniela","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/es/es_AR/daniela/high/es_AR-daniela-high.onnx","7CEB1FC0DAB349418C5B54A639AE9EE595212D7C9EA422220D8419163D5CC985",null,114199011),
+        new Client("es_AR-daniela-high.onnx.json","daniela","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/es/es_AR/daniela/high/es_AR-daniela-high.onnx.json","AEDBF69647E1D754C62ECF8E0366CA5F16AF3E768E3C6B5329AF6EB6BDE3852B",null,7248),
+        new Client("es_MX-claude-high.onnx","claude","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/es/es_MX/claude/high/es_MX-claude-high.onnx","3EF40A71EA63852CD8AB7E6FA7D2ECDCFA67A0B47C9C48E3F10E02EE02083EA0",null,63122309),
+        new Client("es_MX-claude-high.onnx.json","claude","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/es/es_MX/claude/high/es_MX-claude-high.onnx.json","1AFC81F703C0E4CB3B4D7C0DCA096B8B54A98806807F0170CF5EB5557723C12D",null,4963),
+        new Client("es_ES-sharvard-medium.onnx","sharvard","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/es/es_ES/sharvard/medium/es_ES-sharvard-medium.onnx","234DC4CF0FDB53CCB76B9B2C4D7EF1330364762674C1B78C1B62D8608C528A54",null,76753841),
+        new Client("es_ES-sharvard-medium.onnx.json","sharvard","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/es/es_ES/sharvard/medium/es_ES-sharvard-medium.onnx.json","C3D92A576C2FB5AC5120C9FEEB6DD09E6577A564E20C75B91981EE1CEB441A90",null,6160),
+        new Client("es_ES-davefx-medium.onnx","davefx","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx","D2C9224E122321AAC3C33343957FFF4D0F465226CB74C66B0F520CA3F8C0DD07",null,63221984),
+        new Client("es_ES-davefx-medium.onnx.json","davefx","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx.json","7D82D069ECCCA0F87963BD23C33166FE1EF6D24A6B231543931BFE692397F256",null,6175),
+        new Client("en_US-ljspeech-medium.onnx","ljspeech","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx","6F52A751E2349ABE7A76735EB09DC1875298C77EA2342FFD2FEF79FF81B87F22",null,63531379),
+        new Client("en_US-ljspeech-medium.onnx.json","ljspeech","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx.json","141D612CC0A95ED7EFC1CA936B845C2364967F2E9217C5DBFCF69FC4D6C65860",null,4972),
+        new Client("pt_BR-faber-medium.onnx","faber","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/pt/pt_BR/faber/medium/pt_BR-faber-medium.onnx","75E913EB463DB0B6AC7DDF68D3E4C9AC19ACE36DC3B710A81039B448352B8FFC",null,63221984),
+        new Client("pt_BR-faber-medium.onnx.json","faber","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/pt/pt_BR/faber/medium/pt_BR-faber-medium.onnx.json","6B6801319E5A70AA4D75C63343515F55D1CD671ECD1AC511586BC16216812261",null,6257),
+        new Client("fr_FR-siwis-medium.onnx","siwis","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx","B1D946FD68D0347155FA59BCE0A018924ABBEF3C1561181DB45CA463D83963EF",null,63221984),
+        new Client("fr_FR-siwis-medium.onnx.json","siwis","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx.json","3B3EFDBCDCAE930C40D8255527170EC5C87BF05E510B67F53D75FD028DF40F43",null,6369),
+        new Client("it_IT-paola-medium.onnx","paola","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/it/it_IT/paola/medium/it_IT-paola-medium.onnx","F9B8658AA8C01F8280AA88488F6E7643A639B6225A81514C40440A01F6364A20",null,63221984),
+        new Client("it_IT-paola-medium.onnx.json","paola","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/it/it_IT/paola/medium/it_IT-paola-medium.onnx.json","10E46E8534DD2D4051F1534BA6542F189F854454ACEA44A6D45FF464A83260FA",null,6114),
+        new Client("de_DE-thorsten-medium.onnx","thorsten","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx","FD270EB3D1EBF91D763F8A0F949B1B1BEBDFEFAEA18C3AAF8577DD34536E064F",null,63221984),
+        new Client("de_DE-thorsten-medium.onnx.json","thorsten","https://huggingface.co/rhasspy/piper-voices/resolve/97f2183611472245675bc257b5849a85ad0e853e/de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx.json","E5BB7410DCBBCC0BE6F4544F6BC66612B315AB5CB3099EC44BB46D860BC7CCA9",null,6455)
     };
 
     private static bool Verified(string path,Client client)
@@ -36,6 +55,7 @@ public static class Package
         using(var stream=File.OpenRead(path))
         using(HashAlgorithm sha=client.Hash.Length==64?(HashAlgorithm)SHA256.Create():SHA512.Create())
             if(!String.Equals(BitConverter.ToString(sha.ComputeHash(stream)).Replace("-",""),client.Hash,StringComparison.OrdinalIgnoreCase))return false;
+        if(client.Publisher==null)return true;
         var ps=new ProcessStartInfo(Path.Combine(Environment.SystemDirectory,@"WindowsPowerShell\v1.0\powershell.exe"),
             "-NoProfile -NonInteractive -Command \"& { $ErrorActionPreference='Stop'; $s=Get-AuthenticodeSignature -LiteralPath $env:ORBITA_FILE; if ($s.Status -ne 'Valid' -or $s.SignerCertificate.GetNameInfo('SimpleName',$false) -ne $env:ORBITA_SIGNER){exit 1} }\"")
             {UseShellExecute=false,CreateNoWindow=true};
@@ -88,7 +108,9 @@ public static class Package
             foreach(var c in Clients)
             {
                 stop.ThrowIfCancellationRequested();
-                string target=Path.Combine(runtime,c.File);
+                string dir=c.File.Contains(".onnx")?Path.Combine(folder,"voz"):runtime;
+                OrbitaStorage.EnsureFolder(dir);
+                string target=Path.Combine(dir,c.File);
                 if(File.Exists(target)&&(File.GetAttributes(target)&FileAttributes.ReparsePoint)!=0)
                     throw new InvalidDataException("No se puede instalar sobre un archivo redirigido.");
                 report("Comprobando "+c.Name,(int)(done*95/total),done);
@@ -130,6 +152,20 @@ public static class Package
         }
         report("Preparando Órbita",96,done);
         Extract(folder,stop);
+        string packages=Path.Combine(folder,@"voz\Lib\site-packages");
+        using(var wheel=ZipFile.OpenRead(Path.Combine(runtime,"piper.whl")))
+        {
+            foreach(var entry in wheel.Entries)
+            {
+                stop.ThrowIfCancellationRequested();
+                if(entry.Name.Length==0)continue;
+                var path=Path.GetFullPath(Path.Combine(packages,entry.FullName));
+                if(!path.StartsWith(packages+Path.DirectorySeparatorChar,StringComparison.OrdinalIgnoreCase))throw new InvalidDataException();
+                OrbitaStorage.EnsureFolder(Path.GetDirectoryName(path));
+                if(File.Exists(path)&&(File.GetAttributes(path)&FileAttributes.ReparsePoint)!=0)throw new InvalidDataException();
+                entry.ExtractToFile(path,true);
+            }
+        }
         stop.ThrowIfCancellationRequested();
         report("Órbita está lista",100,done);
     }

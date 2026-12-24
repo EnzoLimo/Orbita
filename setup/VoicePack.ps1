@@ -11,7 +11,7 @@ $catalog=Get-Content "$root\src\VoiceCatalog.cs" -Raw -Encoding UTF8
 $models=[regex]::Matches($catalog,'new VoiceChoice\("([\w-]+)"')
 if(!$models.Count){throw 'Falta el catálogo de voz.'}
 foreach($model in $models){
-    foreach($suffix in '.onnx','.onnx.json','-LICENSE.txt'){
+    foreach($suffix in '-LICENSE.txt'){
         $name=$model.Groups[1].Value+$suffix
         Add-VoiceFile "$voice\$name" $name
     }
@@ -34,7 +34,7 @@ foreach($file in Get-ChildItem "$python\Lib" -File -Recurse -Filter *.py){
 }
 $packages="$voice\Lib\site-packages"
 foreach($dir in Get-ChildItem $packages -Directory){
-    if($dir.Name -notmatch '^(numpy(\.libs)?|onnxruntime|onnx_asr|piper_tts|flatbuffers|packaging|pathvalidate|protobuf|google)(-[\d.]+\.dist-info)?$'){continue}
+    if($dir.Name -notmatch '^(numpy(\.libs)?|onnxruntime|onnx_asr|flatbuffers|packaging|pathvalidate|protobuf|google)(-[\d.]+\.dist-info)?$'){continue}
     foreach($file in Get-ChildItem $dir.FullName -File -Recurse){
         $rel=$file.FullName.Substring($voice.Length+1)
         if($rel -match '\\(__pycache__|tests|test)\\|\.pyc$|\\(RECORD|direct_url\.json)$'){continue}

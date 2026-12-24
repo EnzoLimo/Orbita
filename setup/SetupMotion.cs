@@ -523,7 +523,7 @@ internal sealed partial class Setup
         Write(g,"Windows x64",new RectangleF(68,11,73,22),10,Soft);
         Write(g,ready?"Órbita ya está instalada":"Tus cuentas en un solo lugar",new RectangleF(60,224,536,50),31,Color.White,true);
         Write(g,ready?"Al abrirla podrás personalizar tu asistente y conectar tus cuentas.":
-            "Conecta ChatGPT y usa los proveedores disponibles en Modelos.\nClaude requiere API. Órbita descargará Node.js desde su sitio oficial.\nSe instalará en D:\\Orbita. Necesitas 2 GB libres.",new RectangleF(92,271,472,63),13,Soft);
+            "Conecta ChatGPT y usa los proveedores disponibles en Modelos.\nDescarga Node.js, Piper y las voces. Solo uso no comercial.\nSe instalará en D:\\Orbita. Necesitas 4 GB libres.",new RectangleF(92,271,472,63),13,Soft);
         if(!started)
         {
             Glow(g,new RectangleF(190,320,276,108),Color.FromArgb(105+(int)(55*install.HoverLevel),Mint));
