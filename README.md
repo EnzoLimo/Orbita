@@ -6,6 +6,21 @@
 
 Todavía queda mucho por mejorar. El reconocimiento puede confundir nombres, una aplicación puede cambiar sus controles y los tiempos de respuesta dependen del equipo y del proveedor. Empieza con tareas reversibles, revisa el destino de cada orden y supervisa la ejecución.
 
+## Antes de instalar
+
+**Windows x64 · Unidad D con 4 GB libres · Internet durante la instalación · Uso personal experimental no comercial**
+
+- **Voz local.** El instalador incluye Parakeet y descarga Piper y nueve voces en seis idiomas. Puedes elegir Daniela (español de Argentina). La síntesis y la transcripción funcionan en el equipo. Activa la escucha solo cuando quieras usarla.
+- **Tu propio ChatGPT.** Puedes omitir la conexión o elegir **ChatGPT → Iniciar sesión** y autorizar tu cuenta en el navegador. No se incluye una cuenta, suscripción ni acceso garantizado a modelos. Se aplican los límites de tu cuenta y la [licencia no comercial del componente de inicio de sesión](chat/LICENSE).
+- **Qué sale del equipo.** Cuando usas un modelo en línea, la consulta transcrita se envía al proveedor elegido. Evita información sensible. En equipos compartidos, usa perfiles de Windows separados y cierra tus sesiones.
+- **Descargas.** El instalador pesa unos 853 MB y descarga otros 769 MB desde Node.js, PyPI y Hugging Face. Comprueba las huellas SHA-256 de esos componentes. El instalador no lleva firma digital. Si Windows lo bloquea, no desactives las protecciones.
+
+### [Descargar Instalar-Orbita.exe para Windows x64](https://github.com/EnzoLimo/Orbita/releases/download/v1.3.1-prototipo.1/Instalar-Orbita.exe)
+
+1. Comprueba el archivo con `Get-FileHash .\Instalar-Orbita.exe -Algorithm SHA256` en PowerShell y compara el resultado con [SHA256SUMS.txt](https://github.com/EnzoLimo/Orbita/releases/download/v1.3.1-prototipo.1/SHA256SUMS.txt). Si no coincide, no lo ejecutes.
+2. Ejecuta el instalador y espera a que termine. Se instala en `D:\Orbita\Aplicacion`. Si ya usas Órbita, ciérrala antes. La instalación puede reemplazar los archivos de la aplicación y reutilizar datos locales de tu usuario de Windows.
+3. Elige la voz, abre Órbita y configura tus conexiones. Prueba primero una pregunta sencilla antes de permitir acciones en otras aplicaciones.
+
 ## Probar Gemini web
 
 1. Abre Gemini en Chrome o Edge e inicia sesión con tu propia cuenta de Google.
@@ -30,7 +45,7 @@ dotnet restore src/Orbita.csproj --locked-mode
 dotnet build src/Orbita.csproj -c Release --no-restore
 ```
 
-Estos comandos compilan la aplicación WPF. El instalador está configurado para D:\Orbita. Los modelos de voz, los entornos Python y Node.js y el SDK de inicio de sesión de ChatGPT se obtienen por separado. Esta publicación no incluye un instalador listo para usar.
+Estos comandos compilan la aplicación WPF. El instalador está configurado para D:\Orbita. Los modelos de voz, los entornos Python y Node.js y el SDK de inicio de sesión de ChatGPT se obtienen por separado. El ZIP de código fuente no incluye esos recursos. Para usar la aplicación, descarga el instalador de arriba.
 
 ## Ideas, recomendaciones y errores
 
