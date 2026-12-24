@@ -1,0 +1,7 @@
+Parakeet TDT 0.6B v3 by NVIDIA
+https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+ONNX conversion and INT8 quantization by istupakov
+https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx/tree/14bad591109f9512ad41f964d38c55b3c5d4a67e
+Licensed under Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+The ONNX model files are included without further changes.

@@ -1,0 +1,15 @@
+Órbita · Avisos de distribución para las fuentes
+
+El titular conserva los derechos del código propio. Este archivo no concede una licencia general de uso, modificación ni redistribución. Se conservan los avisos de terceros y los derechos que les correspondan. Las condiciones del SDK y del motor de voz se aplican a esos componentes.
+
+El archivo ZIP de fuentes no incluye ejecutables, credenciales, modelos, SDK de autenticación ni entornos Python o Node.js. La aplicación WPF se compila en Windows x64 con .NET 10 y el SDK de Windows mediante «dotnet restore src/Orbita.csproj --locked-mode» y «dotnet build src/Orbita.csproj -c Release --no-restore». La compilación del instalador y las funciones de voz e inicio de sesión requieren recursos externos. La ruta de instalación configurada es D:\Orbita.
+
+Componentes y referencias
+* Liquid Glass. Aviso MIT en licencias/LiquidGlass.txt.
+* NAudio 2.2.1 y System.Speech 10.0.5, MIT. PdfPig 0.1.16, Apache-2.0. Las versiones de NuGet quedan fijadas en src/packages.lock.json.
+* El SDK Sign-in with ChatGPT DevKit de OpenAI tiene condiciones de uso no comercial. El texto completo figura en chat/LICENSE. El puente chat/bridge.mjs necesita el SDK externo. El uso comercial del SDK requiere un acuerdo independiente.
+* Piper TTS 1.9.2, GPL-3.0-or-later. Véanse voz/COPYING y https://github.com/OHF-Voice/piper1-gpl. La publicación de binarios que lo incluyan requiere revisar y cumplir las obligaciones de código fuente correspondiente y avisos.
+* Parakeet TDT 0.6B v3 de NVIDIA, conversión ONNX INT8 de istupakov, CC BY 4.0. Véase licencias/Parakeet.txt para los detalles de la distribución local.
+* Las fichas de voz en voz/*-LICENSE.txt describen los conjuntos de datos y autores. Procedencia https://huggingface.co/rhasspy/piper-voices/tree/97f2183611472245675bc257b5849a85ad0e853e. Las fichas indican CC BY-SA 4.0 para Daniela, CC BY 3.0 para Sharvard, CC BY 4.0 para Siwis, Apache-2.0 para Claude, dominio público para LJSpeech y CC0 para Davefx, Thorsten, Paola y Faber. Estas fichas por sí solas no acreditan autorización para redistribuir cada modelo entrenado.
+
+No distribuir el directorio de instalación ni el instalador bajo una licencia global. Antes de distribuir binarios se deben revisar las condiciones de todos los componentes incluidos y acompañar los avisos y fuentes que correspondan.

@@ -1,0 +1,128 @@
+circleback	circleback_ask	question, search_terms, person, meeting, since, until
+circleback	circleback_recap	meeting, person, date
+circleback	circleback_action_items	meeting, person, status, search, since
+circleback	circleback_meetings	query, person, since, until
+circleback	circleback_prep	meeting
+circleback	circleback_add_action_item	title, meeting, assignee, description
+circleback	circleback_complete_action_item	item, meeting, done
+circleback	circleback_card_open	meeting_id, tab
+circleback	circleback_card_transcript	meeting_id, around, from, highlight
+circleback	circleback_card_connect	action
+circleback	circleback_card_toggle	id, done
+circleback	circleback_card_run	tool, args
+claude	claude_start	prompt, intent, session, sessions, name, reference, folder, model, effort, ultracode, mode, confirm, token, files, add_dirs, disabled_mcp, disabled_plugins, background, worktree, agent, style, from, cid, where
+claude	claude_thread	session_id, session, show
+claude	claude_answer	said, session_id, sid, choice, picks, answers, text, rid, from
+claude	claude_stop	session_id, session, sid, from
+claude	claude_inbox	folder
+claude	claude_recents	query, day, status, folder
+claude	claude_home	prompt, draft
+claude	claude_usage	
+claude	claude_session	action, session, value, confirm, token, session_id
+claude	claude_create_agent	name, description, prompt, scope, folder, confirm
+claude	claude_skills	
+claude	claude_help	page
+claude	claude_send	sid, text, cid, from, confirm, token, files
+claude	claude_sync	sid, cursor, before, item, offset, img
+claude	claude_ctl	op, sid
+claude	claude_task_status	session_id, poll
+claude	claude_open_session	session_id, session, query
+claude	claude_issues	folder
+claude	claude_connectors	set, on, action, from
+claude	claude_prs	session, session_id, folder, show, open
+cue	cue_ask	message, agent, files, mode, intent, review, route, task_id, from
+cue	cue_agents	message, agent, files, from
+cue	cue_agent	agent, message, files, agent_id, from
+cue	cue_activity	from
+cue	cue_stop	agent, task_id, from
+cue	cue_edit_agent	agent, name, about, agent_id, from
+cue	cue_decide	decision, agent, task_id, from
+cue	cue_inbox	from
+cue	cue_recent	query, open, from
+cue	cue_rename_task	title, query, task_id
+cue	cue_help	from
+cue	cue_reply	text, agent, files, task_id, from
+cue	cue_approve	task_id, event_id, choice, tap
+cue	cue_open	url, copy, agent
+cue	cue_open_task	task_id, from
+cue	cue_poll	task_id, agent_id
+cue	cue_connectors	from
+cue	cue_profile	agent, agent_id, from
+cue	cue_computer	agent, agent_id, task_id, from
+cue	cue_create_agent	name, about, skip_role, background, shape, face, confirm, tap, from
+cue	cue_create_group	agents, name, member_ids, message, confirm, tap, from
+cue	cue_screen	agent_id, task_id, wake, viewer_part, stop, from
+cue	cue_status	probe, from
+googledocs	googledocs_open	document
+googledocs	googledocs_new	title, content
+googledocs	googledocs_find	query, days
+googledocs	googledocs_read	document
+googledocs	googledocs_polish	original, replacement, instruction, document
+googledocs	googledocs_insert	text, after, before, position, inline, label, document
+googledocs	googledocs_delete	passage, label, document
+googledocs	googledocs_format	changes, summary, font, font_size, line_spacing, first_line_indent, tidy, blank_lines, document
+googledocs	googledocs_download	document, format, folder
+googledocs	googledocs_rename	new_title, document
+googledocs	googledocs_undo	document
+googledocs	googledocs_card_open	doc_id
+googledocs	googledocs_card_undo	edit_id
+googledocs	googledocs_card_file	file_id, action
+googletasks	googletasks_show	view, list
+googletasks	googletasks_next	list
+googletasks	googletasks_complete	scope, task, tasks, list, done
+googletasks	googletasks_add	title, due, notes, priority, list, tasks
+googletasks	googletasks_update	task, list, title, due, notes, append_notes, clear_notes, priority, move_to
+googletasks	googletasks_delete	task, list
+googletasks	googletasks_new_list	title
+googletasks	googletasks_undo	
+googletasks	googletasks_read	list, include_completed
+googletasks	googletasks_card_sync	
+googletasks	googletasks_card_toggle	list_id, task_id, done, from
+googletasks	googletasks_card_add	list_id, title, due
+googletasks	googletasks_card_undo	undo_id
+googletasks	googletasks_card_sort	list_id, sort, move
+bot	view_bot_desktop_live	bot
+bot	grokbot_show	bot
+bot	grokbot_list	
+bot	get_grokbots	
+bot	grokbot_help	page
+bot	grokbot_thread	bot, limit, show
+bot	grokbot_send	addressedAs, task, recipientIds, newGroup, groupName, message, files
+bot	grokbot_card_send	bot, group, members, groupName, message, attachments, heldFiles, newGroup
+bot	grokbot_card_upload	bot, uploadId, name, type, offset, total, chunk
+bot	grokbot_create	name, description, label, notifications, color, shape
+bot	grokbot_card_snapshot	bot, beforeSeq
+bot	grokbot_card_seen	bot, entryId
+bot	grokbot_card_image	bot, entryId, index
+bot	grokbot_card_action	bot, entryId, action, values, custom
+bot	grokbot_card_group_edit	group, members, name
+bot	grokbot_card_group_create	members, groupName, newGroup, heldFiles
+bot	grokbot_card_entry	bot, entryId, offset, version
+bot	grokbot_open_computer_window	bot
+bot	grokbot_card_screen	bot
+bot	grokbot_reconnect	
+bot	grokbot_reply_check	bot, since
+manus	manus_dispatch	prompt, mode, profile, task_id, new_chat, project_id, project, session, attach, intent, route, reference, files, route_project
+manus	manus_task	task_id, query, draft, embed, since, poll, snap, reopen_snap, z, thread_before, thread_turn
+manus	manus_send	prompt, task_id, mode, profile, project_id, attachments, task_references, skills, connectors, send_id
+manus	manus_stop	task_id, embed
+manus	manus_confirm	task_id, choice, event_id, embed
+manus	manus_inbox	project
+manus	manus_history	day, query, status, limit, project, embed, recent, cursor
+manus	manus_computer	task_id
+manus	manus_open	task_id, query, from, relaunch, reopen_token
+manus	manus_model	profile
+manus	manus_compose	prompt, embed, ref_task_id, ref_title
+manus	manus_result	task_id
+manus	manus_attach	source, prompt, task_id
+manus	manus_creations	type, embed
+manus	manus_publish	task_id, website_id, visibility, token
+manus	manus_skills	
+manus	manus_connectors	set, on
+manus	manus_projects	limit
+manus	manus_new_project	name, instruction
+manus	manus_files	type, embed
+manus	manus_rename	task_id, query, title
+manus	manus_share	task_id, query
+manus	manus_delete	task_id, query, confirm
+manus	manus_status	probe
